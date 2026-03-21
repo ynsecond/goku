@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>🎀 語句ドリル 第6回 🎀</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Zen+Maru+Gothic:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff5f9;--c:#fff0f5;--c2:#ffe8f0;--a:#ff6b9d;--ok:#44d7a8;--okB:#e6fff6;--ngB:#fff0f0;--w:#ffb347;--p:#c38fff;--bl:#7eb8ff;--pk:#ff8ec4;--t:#5a3e5c;--s:#9b7fa0;--d:#d4b8d9;--bd:#f5d0e0;--mg:#ffd6e8}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0;padding:0}
+html{font-size:16px}
+body{background:var(--bg);color:var(--t);font-family:'Zen Maru Gothic','Noto Sans JP',sans-serif;-webkit-text-size-adjust:100%;overscroll-behavior-y:contain;min-height:100vh;
+  background-image:radial-gradient(circle at 20% 80%,#ffe0f044 0%,transparent 50%),radial-gradient(circle at 80% 20%,#e8d0ff33 0%,transparent 50%),radial-gradient(circle at 50% 50%,#ffd0e822 0%,transparent 70%)}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+.w{max-width:520px;margin:0 auto;padding-bottom:48px;position:relative}
+.hd{padding:14px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--bd);
+  background:linear-gradient(135deg,#fff5f8ee,#fef0ffee);position:sticky;top:0;z-index:10;backdrop-filter:blur(10px)}
+.hd-l{display:flex;align-items:center;gap:8px}.hd-l .tt{font-size:16px;font-weight:900;color:#d4609a}
+.badge{font-size:11px;padding:4px 12px;border-radius:20px;background:linear-gradient(135deg,#ff8ec4,#ff6b9d);color:#fff;font-weight:800;box-shadow:0 2px 8px #ff8ec444}
+.hb{background:#fff;border:2px solid var(--bd);border-radius:12px;color:var(--a);padding:8px 14px;font-size:13px;font-weight:700;box-shadow:0 2px 6px #ffd0e844}
+.pg{padding:20px;display:none}.pg.on{display:block}
+@keyframes fu{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes sparkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.2)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes popIn{0%{transform:scale(0) rotate(-10deg);opacity:0}60%{transform:scale(1.15) rotate(3deg)}100%{transform:scale(1) rotate(0);opacity:1}}
+@keyframes confetti{0%{transform:translateY(0) rotate(0);opacity:1}100%{transform:translateY(120vh) rotate(720deg);opacity:0}}
+@keyframes heartBurst{0%{transform:scale(0);opacity:1}50%{transform:scale(1.4);opacity:.8}100%{transform:scale(0);opacity:0}}
+@keyframes rainbowShine{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes bounce{0%,100%{transform:translateY(0)}30%{transform:translateY(-12px)}60%{transform:translateY(-6px)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
+.fi{animation:fu .4s ease}
+.b{width:100%;padding:18px 24px;border-radius:20px;font-size:18px;font-weight:800;color:#fff;transition:all .2s;position:relative;overflow:hidden}
+.b:disabled{opacity:.35;cursor:default}
+.b::after{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:linear-gradient(45deg,transparent,rgba(255,255,255,.15),transparent);transform:rotate(45deg);transition:.5s}
+.b:active::after{left:100%}
+.bp{background:linear-gradient(135deg,#ff8ec4,#ff6b9d,#ff8ec4);background-size:200% 200%;animation:rainbowShine 3s ease infinite;box-shadow:0 4px 20px #ff8ec455}
+.bo{background:linear-gradient(135deg,#44d7a8,#7ee8c7);box-shadow:0 4px 20px #44d7a844}
+.bv{background:linear-gradient(135deg,#c38fff,#a78bfa,#8b9cf7);box-shadow:0 4px 20px #c38fff44}
+.bg2{background:#fff;color:var(--a);border:2.5px dashed var(--bd);box-shadow:0 2px 10px #ffd0e833}
+.pr-r{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px;font-weight:700}
+.pr-b{height:10px;border-radius:10px;background:#fce4ec;overflow:hidden;border:1px solid #f8bbd0}
+.pr-f{height:100%;border-radius:10px;background:linear-gradient(90deg,#ff8ec4,#c38fff,#7eb8ff);background-size:200% 200%;animation:rainbowShine 2s ease infinite;transition:width .4s}
+.sb0{padding:6px 16px;border-radius:20px;font-size:13px;font-weight:900;background:linear-gradient(135deg,#f3e5ff,#ffe0f5);color:#b060d0;border:1.5px solid #e0b0f0}
+.ins{font-size:15px;color:var(--t);margin-bottom:16px;padding:14px 16px;background:#fff;border-radius:16px;line-height:2;border-left:4px solid var(--pk);white-space:pre-wrap;box-shadow:0 2px 12px #ffd0e822}
+.ins.rt{border-left-color:var(--w)}
+.qc{background:#fff;border-radius:20px;padding:24px 20px;margin-bottom:20px;border:2px solid var(--bd);box-shadow:0 4px 20px #ffd0e822;position:relative}
+.qc::before{content:'✨';position:absolute;top:-8px;right:16px;font-size:18px;animation:sparkle 2s ease infinite}
+.qb{font-size:42px;font-weight:900;color:#d4609a;letter-spacing:14px;font-family:'Zen Maru Gothic',serif;text-align:center}
+.sg{display:grid;gap:10px;margin-bottom:16px}
+.sb2{padding:16px 14px;border-radius:16px;border:2.5px solid #f0d0e0;background:#fff;color:var(--t);font-size:17px;font-weight:700;transition:all .15s;box-shadow:0 2px 8px #ffd0e811}
+.sb2.sel{border-color:var(--a);background:linear-gradient(135deg,#fff0f5,#ffe8f5);color:var(--a);box-shadow:0 4px 16px #ff8ec433;transform:scale(1.02)}
+.sb2.cor{border-color:var(--ok)!important;background:var(--okB)!important;color:#2a9d6e!important;box-shadow:0 4px 16px #44d7a844!important}
+.sb2.wr{border-color:#ff6b6b!important;background:#fff0f0!important;color:#ff6b6b!important}
+.cw{position:relative;width:100%;margin:0 auto 16px;touch-action:none;user-select:none;-webkit-user-select:none}
+.cw canvas{width:100%;height:auto;background:#fffcf5;border-radius:20px;border:3px solid var(--bd);display:block;touch-action:none;cursor:crosshair;box-shadow:inset 0 2px 8px #ffd0e822}
+.ch{position:absolute;bottom:10px;right:14px;font-size:12px;color:#d4a0b8;pointer-events:none}
+.cb{padding:10px 28px;border-radius:14px;font-size:14px;font-weight:700;background:#fff;color:var(--s);border:2px solid var(--d);box-shadow:0 2px 6px #ffd0e822}
+.ab{padding:22px;border-radius:22px;margin-bottom:16px;background:linear-gradient(135deg,#fff8fc,#f8f0ff);border:2.5px solid var(--p);box-shadow:0 4px 24px #c38fff22;position:relative}
+.ab::before{content:'🎀';position:absolute;top:-12px;left:20px;font-size:20px}
+.ak{font-size:60px;font-weight:900;color:#d4609a;font-family:'Zen Maru Gothic',serif;letter-spacing:4px;margin-bottom:8px;text-align:center;animation:popIn .5s ease}
+.ak2{font-size:48px;letter-spacing:6px}
+.ex{font-size:16px;color:var(--t);line-height:2;padding:14px 16px;border-radius:14px;background:#fff5f8;border:1px solid #fce4ec}
+.jt{font-size:17px;color:var(--s);text-align:center;margin-bottom:14px;font-weight:700}
+.jg{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.res-ok{text-align:center;padding:20px;background:linear-gradient(135deg,#e6fff6,#f0fff8);border:3px solid var(--ok);border-radius:22px;margin-bottom:16px;position:relative;overflow:hidden}
+.res-ok::after{content:'🌟💖🌟';position:absolute;top:6px;right:10px;font-size:14px;animation:sparkle 1.5s ease infinite}
+.res-ng{text-align:center;padding:20px;background:#fff5f0;border:3px solid #ffaa88;border-radius:22px;margin-bottom:16px}
+.wb{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;padding:12px 14px;background:#fff;border-radius:16px;border:1.5px solid var(--bd)}
+.wb span{padding:6px 12px;border-radius:12px;font-size:15px;font-weight:700;background:linear-gradient(135deg,#f0f4ff,#e8f0ff);color:#6088cc;border:1.5px solid #c8d8f0}
+.qp{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap}
+.qp .bx{padding:10px 18px;border-radius:14px}.qp .bxg{background:linear-gradient(135deg,#f8f0ff,#f0e8ff);border:2px solid #d8c0f0}
+.qp .bxf{background:linear-gradient(135deg,#fff0f5,#ffe8f0);border:2px dashed #f0a0c0}
+.qp .lb{font-size:11px;margin-bottom:4px;text-align:center;font-weight:700}.qp .lg{color:#a060d0}.qp .lf{color:var(--a)}
+.qp .kj{font-size:32px;font-weight:900;color:#d4609a;font-family:'Zen Maru Gothic',serif;text-align:center}
+.qp .eq{font-size:26px;color:var(--d)}
+.hr{display:flex;align-items:center;gap:14px;padding:16px;background:#fff;border-radius:18px;margin-bottom:8px;border:2px solid var(--bd);cursor:pointer;transition:all .15s;box-shadow:0 2px 12px #ffd0e816}
+.hr:active{transform:scale(.97);box-shadow:0 4px 20px #ffd0e833}
+.hn{min-width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900;color:#fff;background:linear-gradient(135deg,#ff8ec4,#c38fff);box-shadow:0 2px 8px #ff8ec433}
+.hi{text-align:left;flex:1}.hi .n{font-size:15px;font-weight:800;color:#d4609a}.hi .d{font-size:12px;color:var(--s);margin-top:3px;line-height:1.5}
+.mk span.ma{padding:6px 14px;border-radius:12px;font-size:16px;font-weight:700;background:#fff0f5;color:#e06090;border:2px solid #f0a0c0}
+.mk span.mb{padding:6px 14px;border-radius:12px;font-size:16px;font-weight:700;background:#f0f4ff;color:#6088cc;border:2px solid #a0c0f0}
+.rr{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:14px;margin-bottom:5px}
+.rr.ok{background:#f0fff8;border:1px solid #b8e8d0}.rr.ng{background:#fff5f0;border:1px solid #f0c8b8}
+.bs{display:flex;flex-direction:column;gap:12px}
+.stg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:22px}
+.stb{background:#fff;border-radius:16px;padding:16px;text-align:center;border:2px solid var(--bd);box-shadow:0 2px 8px #ffd0e811}
+.sent{font-size:17px;color:var(--t);line-height:2.4;text-align:left}
+/* Confetti */
+.confetti-container{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:999;overflow:hidden}
+.confetti-piece{position:absolute;top:-20px;width:12px;height:12px;animation:confetti 2.5s ease-out forwards}
+/* Heart burst */
+.heart-burst{position:fixed;pointer-events:none;z-index:1000;font-size:30px;animation:heartBurst 1s ease forwards}
+/* Decorative elements */
+.deco-star{position:absolute;color:#ffd0e8;font-size:14px;animation:sparkle 3s ease infinite;pointer-events:none;z-index:0}
+</style>
+</head>
+<body>
+<div class="w">
+<div class="hd"><div class="hd-l"><span style="font-size:22px">🎀</span><span class="tt">語句ドリル</span><span class="badge">✨第6回✨</span></div>
+<button class="hb" id="hBtn" style="display:none" onclick="goHome()">🏠</button></div>
+<div id="ph" class="pg on"></div><div id="pq" class="pg"></div><div id="ps" class="pg"></div>
+<div id="pr" class="pg"></div><div id="prs" class="pg"></div><div id="py" class="pg"></div>
+<div id="confetti" class="confetti-container"></div>
+</div>
+<script>
+const S=[
+{id:"s1",n:"1",ty:"w",tl:"似た意味の漢字①",desc:"次の漢字とよく似た意味を表す漢字を□に入れて、完成した熟語を答えなさい。",eg:"暗□ → 暗黒",
+q:[{id:"1-1",d:"暗□",a:"黒",w:"暗黒（あんこく）",x:"「暗」も「黒」もどちらも「くらい」。暗黒＝まっくらなこと。"},
+{id:"1-2",d:"□転",a:"回",w:"回転（かいてん）",x:"「転」も「回」も「まわる」。回転＝くるくるまわること。"},
+{id:"1-3",d:"停□",a:"止",w:"停止（ていし）",x:"「停」も「止」も「とまる」。停止＝止まること。"},
+{id:"1-4",d:"□童",a:"児",w:"児童（じどう）",x:"「童」も「児」も「こども」。児童＝小学生のこと。"},
+{id:"1-5",d:"幸□",a:"福",w:"幸福（こうふく）",x:"「幸」も「福」も「しあわせ」。幸福＝とてもしあわせなこと。"},
+{id:"1-6",d:"□冷",a:"寒",w:"寒冷（かんれい）",x:"「寒」も「冷」もどちらも「つめたい」。寒冷＝さむくてつめたいこと。"}]},
+{id:"s2",n:"2",ty:"w",tl:"似た意味の漢字②",desc:"次の漢字とよく似た意味を表す漢字を□に入れて、完成した熟語を答えなさい。",eg:"□産 → 生産",
+q:[{id:"2-1",d:"□産",a:"生",w:"生産（せいさん）",x:"「産」も「生」も「うむ」。生産＝ものを作り出すこと。"},
+{id:"2-2",d:"広□",a:"大",w:"広大（こうだい）",x:"「広」は「ひろい」、「大」は「おおきい」。"},
+{id:"2-3",d:"□考",a:"思",w:"思考（しこう）",x:"「考」も「思」も「かんがえる」。思考＝頭の中で考えること。"},
+{id:"2-4",d:"運□",a:"送",w:"運送（うんそう）",x:"「運」も「送」も「おくる・はこぶ」。運送＝ものを運びおくること。"},
+{id:"2-5",d:"倉□",a:"庫",w:"倉庫（そうこ）",x:"「倉」も「庫」も「くら」。倉庫＝ものを保管する建物。"},
+{id:"2-6",d:"道□",a:"路",w:"道路（どうろ）",x:"「道」も「路」も「みち」。道路＝車や人が通る道。"}]},
+{id:"s3",n:"3",ty:"w",tl:"類義語をつくろう①",desc:"次のそれぞれが類義語の組み合わせとなるように、□に漢字一字を入れて、完成した熟語を答えなさい。",eg:"終生 ≒ □生 → 一生",
+q:[{id:"3-1",g:"終生",d:"□生",a:"一",w:"一生（いっしょう）",x:"「終生」も「一生」も生まれてから死ぬまで。"},
+{id:"3-2",g:"決心",d:"決□",a:"意",w:"決意（けつい）",x:"「決心」も「決意」も心を決めること。"},
+{id:"3-3",g:"案外",d:"□外",a:"意",w:"意外（いがい）",x:"「案外」も「意外」も思ったのとちがうこと。"},
+{id:"3-4",g:"主要",d:"□要",a:"重",w:"重要（じゅうよう）",x:"「主要」も「重要」もとても大事なこと。"},
+{id:"3-5",g:"非礼",d:"□礼",a:"無",w:"無礼（ぶれい）※失礼も正解",x:"「非礼」も「無礼」もれいぎに反すること。「失礼」も同じ意味だよ。"},
+{id:"3-6",g:"結末",d:"結□",a:"果",w:"結果（けっか）",x:"「結末」も「結果」も出来事のおわり。"},
+{id:"3-7",g:"自然",d:"□然",a:"天",w:"天然（てんねん）",x:"「自然」も「天然」も人の手が加わっていないこと。"},
+{id:"3-8",g:"活用",d:"□用",a:"利",w:"利用（りよう）",x:"「活用」も「利用」もうまく使うこと。"}]},
+{id:"s4",n:"4",ty:"w",tl:"類義語をつくろう②",desc:"次のそれぞれが類義語の組み合わせとなるように、□に漢字一字を入れて、完成した熟語を答えなさい。",eg:"心配 ≒ □安 → 不安",
+q:[{id:"4-1",g:"心配",d:"□安",a:"不",w:"不安（ふあん）",x:"「心配」も「不安」も安心できない気持ち。"},
+{id:"4-2",g:"応答",d:"□事",a:"返",w:"返事（へんじ）",x:"「応答」も「返事」も答えること。"},
+{id:"4-3",g:"立身",d:"□世",a:"出",w:"出世（しゅっせ）",x:"「立身」も「出世」も世の中で成功すること。"},
+{id:"4-4",g:"長所",d:"□点",a:"美",w:"美点（びてん）",x:"「長所」も「美点」もすぐれた良いところ。"},
+{id:"4-5",g:"収入",d:"□得",a:"所",w:"所得（しょとく）",x:"「収入」も「所得」もお金が入ること。"},
+{id:"4-6",g:"原因",d:"□由",a:"理",w:"理由（りゆう）",x:"「原因」も「理由」も「なぜ？」の答え。"},
+{id:"4-7",g:"風景",d:"景□",a:"色",w:"景色（けしき）",x:"「風景」も「景色」もまわりのようす。"},
+{id:"4-8",g:"手段",d:"方□",a:"法",w:"方法（ほうほう）",x:"「手段」も「方法」もやり方のこと。"}]},
+{id:"s5",n:"5",ty:"sel",tl:"類義語を選ぼう①",desc:"次の熟語の類義語をあとからそれぞれ選び、記号で答えなさい。",eg:"旅館 → エ（宿屋）",
+ch:[{s:"ア",w:"成果"},{s:"イ",w:"快活"},{s:"ウ",w:"容易"},{s:"エ",w:"宿屋"},{s:"オ",w:"同意"},{s:"カ",w:"使命"}],
+q:[{id:"5-1",g:"旅館",a:"エ",x:"「旅館」＝泊まるお宿。「宿屋」も同じ。"},
+{id:"5-2",g:"賛成",a:"オ",x:"「賛成」＝いいと思うこと。「同意」も同じ。"},
+{id:"5-3",g:"任務",a:"カ",x:"「任務」＝まかされた仕事。「使命」も大切な役目。"},
+{id:"5-4",g:"業績",a:"ア",x:"「業績」＝やりとげた結果。「成果」も同じ。"},
+{id:"5-5",g:"活発",a:"イ",x:"「活発」＝元気に動くこと。「快活」も同じ。"},
+{id:"5-6",g:"簡単",a:"ウ",x:"「簡単」＝かんたん。「容易」もやさしいこと。"}]},
+{id:"s6",n:"6",ty:"w2",tl:"類義語→漢字に直そう①",desc:"次の熟語の類義語をあとからそれぞれ選び、漢字に直しなさい。",eg:"進歩 → 向上（こうじょう）",
+wb:["こうじょう","しゅくめい","しんそう","いりょう","しょじ","はついく","くしん","おんしん"],
+q:[{id:"6-1",g:"進歩",a:"向上",r:"こうじょう",x:"「進歩」も「向上」もだんだん良くなること。"},
+{id:"6-2",g:"運命",a:"宿命",r:"しゅくめい",x:"「運命」も「宿命」も決まっていること。"},
+{id:"6-3",g:"真実",a:"真相",r:"しんそう",x:"「真実」も「真相」も本当のこと。"},
+{id:"6-4",g:"衣服",a:"衣料",r:"いりょう",x:"「衣服」も「衣料」も着るもの。"},
+{id:"6-5",g:"所有",a:"所持",r:"しょじ",x:"「所有」も「所持」も持っていること。"},
+{id:"6-6",g:"成長",a:"発育",r:"はついく",x:"「成長」も「発育」も大きくなること。"},
+{id:"6-7",g:"苦労",a:"苦心",r:"くしん",x:"「苦労」も「苦心」もつらい思い。"},
+{id:"6-8",g:"消息",a:"音信",r:"おんしん",x:"「消息」も「音信」もたより・連絡。"}]},
+{id:"s7",n:"7",ty:"sel",tl:"類義語を選ぼう②",desc:"次の熟語の類義語をあとからそれぞれ選び、記号で答えなさい。",eg:"近辺 → イ（付近）",
+ch:[{s:"ア",w:"明白"},{s:"イ",w:"付近"},{s:"ウ",w:"好意"},{s:"エ",w:"応援"},{s:"オ",w:"無事"},{s:"カ",w:"他界"}],
+q:[{id:"7-1",g:"近辺",a:"イ",x:"「近辺」も「付近」もちかいところ。"},
+{id:"7-2",g:"死去",a:"カ",x:"「死去」も「他界」も亡くなること。"},
+{id:"7-3",g:"安全",a:"オ",x:"「安全」も「無事」も危なくないこと。"},
+{id:"7-4",g:"親切",a:"ウ",x:"「親切」も「好意」も思いやりの気持ち。"},
+{id:"7-5",g:"歴然",a:"ア",x:"「歴然」も「明白」もはっきりしていること。"},
+{id:"7-6",g:"加勢",a:"エ",x:"「加勢」も「応援」も力をかすこと。"}]},
+{id:"s8",n:"8",ty:"w2",tl:"類義語→漢字に直そう②",desc:"次の熟語の類義語をあとからそれぞれ選び、漢字に直しなさい。",eg:"平気 → 平然（へいぜん）",
+wb:["へいぜん","たんしょ","ようい","ほうい","たいけん","てんこう","かんどう","ゆうめい"],
+q:[{id:"8-1",g:"平気",a:"平然",r:"へいぜん",x:"「平気」も「平然」も何ともない様子。"},
+{id:"8-2",g:"欠点",a:"短所",r:"たんしょ",x:"「欠点」も「短所」もダメなところ。"},
+{id:"8-3",g:"準備",a:"用意",r:"ようい",x:"「準備」も「用意」もととのえること。"},
+{id:"8-4",g:"方角",a:"方位",r:"ほうい",x:"「方角」も「方位」もむきのこと。"},
+{id:"8-5",g:"経験",a:"体験",r:"たいけん",x:"「経験」も「体験」もやってみたこと。"},
+{id:"8-6",g:"天気",a:"天候",r:"てんこう",x:"「天気」も「天候」も空のようす。"},
+{id:"8-7",g:"感激",a:"感動",r:"かんどう",x:"「感激」も「感動」も心が動かされること。"},
+{id:"8-8",g:"著名",a:"有名",r:"ゆうめい",x:"「著名」も「有名」もよく知られていること。"}]},
+{id:"s9",n:"修飾語①",ty:"wex",tl:"修飾されている言葉をぬき出そう",
+desc:"次の＿線部の言葉によって修飾されている言葉をそれぞれぬき出しなさい。",eg:"「大きな」はりのある声で… → 答え：はり",
+q:[
+{id:"9-1",sen:"出しぬけに、先生は大きな声で歌をはじめました。",ul:"出しぬけに",a:"はじめました",x:"「出しぬけに」＝とつぜん。とつぜん何をした？→「はじめました」を修飾。"},
+{id:"9-2",sen:"今さら、どんなにあやまってもゆるさないよ。",ul:"どんなに",a:"あやまっても",x:"「どんなに」→どのくらいあやまっても？「あやまっても」を修飾。"},
+{id:"9-3",sen:"もうそろそろ帰ろうと考えました。",ul:"もう",a:"そろそろ",x:"「もう」は「そろそろ」を強めている。"},
+{id:"9-4",sen:"どれほどすずしい考えが心にうかんでくることか。",ul:"どれほど",a:"すずしい",x:"「どれほど」→どのくらいすずしい？"},
+{id:"9-5",sen:"ふと、おそろしいことが心にうかんできました。",ul:"ふと",a:"うかんで",x:"「ふと」→ふとどうした？「うかんで」を修飾。"},
+{id:"9-6",sen:"まだ黒いけむりがもくもくと出てきていました。",ul:"もくもくと",a:"出て",x:"「もくもくと」→もくもくとどうした？「出て」を修飾。"},
+{id:"9-7",sen:"今では安心して遊べる広場も少なくなった。",ul:"安心して",a:"遊べる",x:"「安心して」→安心してどうする？「遊べる」を修飾。"},
+{id:"9-8",sen:"もっとたくさん食べなさい。",ul:"もっと",a:"たくさん",x:"「もっと」→もっとどのくらい？「たくさん」を修飾。"},
+{id:"9-9",sen:"最近つくづくおいしいと思う。",ul:"つくづく",a:"思う",x:"「つくづく」→つくづくどうする？「思う」を修飾。"},
+{id:"9-10",sen:"山田さんは、走り回っている犬たちを楽しそうに見ていました。",ul:"楽しそうに",a:"見ていました",x:"「楽しそうに」→楽しそうにどうした？「見ていました」を修飾。"},
+{id:"9-11",sen:"やがて、ひとまとめにされていた犬たちの犬を見えなくなり、森は静かになりました。",ul:"やがて",a:"見えなくなり",x:"「やがて」＝しばらくして。やがてどうなった？"},
+{id:"9-12",sen:"ひょうしに、土間にくりがころがり出しました。",ul:"ひょうしに",a:"ころがり出しました",x:"「ひょうしに」＝そのとたんに。"}]},
+{id:"s10",n:"修飾語②",ty:"wex",tl:"修飾している言葉をぬき出そう",
+desc:"次の＿線部を修飾している言葉を、それぞれすべてぬき出しなさい。",eg:"月の「光」は… → 答え：月の",
+q:[
+{id:"10-1",sen:"雪の上は水をけんめいにくぐっている。",ul:"上",a:"雪の",x:"「上」をくわしくしているのは？→「雪の」上。"},
+{id:"10-2",sen:"月の光は川底にもとどいています。",ul:"光",a:"月の",x:"「光」をくわしくしているのは？→「月の」光。"},
+{id:"10-3",sen:"どんな人でもけんめいに努力する心をもっています。",ul:"心",a:"努力する",x:"「心」をくわしくしているのは？→「努力する」心。"},
+{id:"10-4",sen:"燃えるような夕日で周りの山々もまっ赤にそまっていました。",ul:"山々",a:"周りの",x:"「山々」をくわしくしているのは？→「周りの」山々。"},
+{id:"10-5",sen:"翌日には、もうあきらめていたひまわりがまっ赤に芽を出した。",ul:"ひまわり",a:"あきらめていた",x:"「ひまわり」をくわしくしているのは？→「あきらめていた」ひまわり。"}]},
+{id:"s11",n:"修飾語③",ty:"wex",tl:"文図で修飾関係を考えよう",
+desc:"例にならい、次の文を読んで、＿線部を修飾している言葉をそれぞれぬき出しなさい。\n\n【例】冷たい 雨が はげしい 勢いで ふる。\n→ 冷たい→雨が　はげしい→勢いで→ふる",eg:"楽しそうに→遊んでいる",
+q:[
+{id:"11-1",sen:"たくさんの子どもたちが庭で楽しそうに遊んでいる。",ul:"遊んでいる",a:"楽しそうに",x:"「遊んでいる」をくわしくしているのは「楽しそうに」。"},
+{id:"11-2",sen:"へいのすきまから月の光がさしこんでいた。",ul:"光",a:"月の",x:"「光」をくわしくしているのは「月の」。"},
+{id:"11-3",sen:"遠くを走る夜汽車の汽笛が聞こえてくる。",ul:"汽笛",a:"夜汽車の",x:"「汽笛」をくわしくしているのは「夜汽車の」。"}]},
+{id:"s12",n:"修飾語④",ty:"sel4",tl:"文節の関係を答えよう",
+desc:"次の二つの線部の文節の関係を、あとからそれぞれ選び、記号で答えなさい。",eg:"「月が」と「のぼると」→ ア",
+ch:[{s:"ア",w:"主語・述語の関係"},{s:"イ",w:"修飾・被修飾の関係"},{s:"ウ",w:"対等の関係"},{s:"エ",w:"補助の関係"}],
+q:[
+{id:"12-1",sen:"朝食は お母さんの 焼いた ホットケーキを 食べました。",m1:"お母さんの",m2:"焼いた",a:"イ",x:"だれが焼いた？→お母さんが。くわしくする関係。"},
+{id:"12-2",sen:"引き出しの 中に しまる。",m1:"引き出しの",m2:"中に",a:"イ",x:"どこの中？→引き出しの中。"},
+{id:"12-3",sen:"今日は 海を わたる 風も さわやかだ。",m1:"海を",m2:"わたる",a:"イ",x:"何をわたる？→海を。"},
+{id:"12-4",sen:"わたしの 心には 喜びさえ わいて きました。",m1:"わいて",m2:"きました",a:"エ",x:"「〜てくる」の形。補助の関係。"},
+{id:"12-5",sen:"キャンプには 北海道や 沖縄の 子どもたちも 参加した。",m1:"北海道や",m2:"沖縄の",a:"ウ",x:"並んでいる対等の関係。"},
+{id:"12-6",sen:"ぼくは 勇気を 出して 中を のぞいて みました。",m1:"勇気を",m2:"出して",a:"イ",x:"何を出す？→勇気を。"},
+{id:"12-7",sen:"月が のぼると あたりは いっそう 静まりかえりました。",m1:"月が",m2:"のぼると",a:"ア",x:"何がのぼる？→月が。主語・述語。"},
+{id:"12-8",sen:"いよいよ 明日は 泣いても 笑っても 決勝戦だ。",m1:"泣いても",m2:"笑っても",a:"ウ",x:"並んでいる対等の関係。"}]}
+];
+
+const A=[];S.forEach((s,si)=>s.q.forEach((q,qi)=>A.push({...q,sec:s,si,qi})));
+const T=A.length;
+let idx=0,ph="ans",pk=null,hs=false,res={},ok=0,ng=0;
+let wl=[],ri=0,rph="ans",rpk=null,rhs=false,rr={},rok=0,rng=0;
+let hi={s:[]};const SK="goku-v6";
+try{const d=localStorage.getItem(SK);if(d)hi=JSON.parse(d);}catch{}
+function sH(){try{localStorage.setItem(SK,JSON.stringify(hi));}catch{}}
+
+// Confetti & Hearts
+function spawnConfetti(){const c=document.getElementById("confetti");c.innerHTML="";
+const cols=["#ff8ec4","#c38fff","#7eb8ff","#ffb347","#44d7a8","#ffd166","#ff6b9d"];
+const shapes=["❤️","⭐","🌟","💖","✨","🎀","💕","🌸"];
+for(let i=0;i<30;i++){const el=document.createElement("span");el.className="confetti-piece";
+el.textContent=shapes[Math.floor(Math.random()*shapes.length)];
+el.style.left=Math.random()*100+"%";el.style.fontSize=(12+Math.random()*16)+"px";
+el.style.animationDelay=Math.random()*1+"s";el.style.animationDuration=(2+Math.random()*1.5)+"s";
+c.appendChild(el);}setTimeout(()=>{c.innerHTML="";},4000);}
+
+function spawnHearts(){for(let i=0;i<6;i++){const h=document.createElement("div");h.className="heart-burst";
+h.textContent=["💖","💕","✨","🌟","⭐","🎀"][i];
+h.style.left=(20+Math.random()*60)+"%";h.style.top=(30+Math.random()*30)+"%";
+h.style.animationDelay=(i*0.15)+"s";h.style.fontSize=(24+Math.random()*20)+"px";
+document.body.appendChild(h);setTimeout(()=>h.remove(),1200);}}
+
+const cuteOk=["すごーい！💖","やったね！🌟","天才！✨","かんぺき！🎀","さすが！💕","キラキラ〜！⭐","ばっちり！🌸"];
+const cuteNg=["おしい！💦","つぎはできるよ！🌸","ドンマイ！💪","がんばって！🌟"];
+function rOkMsg(){return cuteOk[Math.floor(Math.random()*cuteOk.length)];}
+function rNgMsg(){return cuteNg[Math.floor(Math.random()*cuteNg.length)];}
+
+// Canvas
+let cv=null,dr=false,lp=null,hc=false;
+function iC(id,w,h){cv=document.getElementById(id);if(!cv)return;cv.width=w;cv.height=h;hc=false;dG(cv);
+cv.addEventListener("touchstart",cS,{passive:false});cv.addEventListener("touchmove",cM,{passive:false});
+cv.addEventListener("touchend",cE,{passive:false});cv.addEventListener("touchcancel",cE,{passive:false});
+cv.onmousedown=cS;cv.onmousemove=cM;cv.onmouseup=cE;cv.onmouseleave=cE;}
+function cP(e){const r=cv.getBoundingClientRect(),t=e.touches?e.touches[0]:e;return{x:(t.clientX-r.left)*(cv.width/r.width),y:(t.clientY-r.top)*(cv.height/r.height)};}
+function cS(e){e.preventDefault();e.stopPropagation();dr=true;lp=cP(e);}
+function cM(e){e.preventDefault();e.stopPropagation();if(!dr||!cv)return;const p=cP(e),c=cv.getContext("2d");
+c.strokeStyle="#d4609a";c.lineWidth=4.5;c.lineCap="round";c.lineJoin="round";c.beginPath();c.moveTo(lp.x,lp.y);c.lineTo(p.x,p.y);c.stroke();lp=p;
+if(!hc){hc=true;hs=true;rhs=true;const b=document.getElementById("ckB");if(b)b.disabled=false;}}
+function cE(e){e.preventDefault();e.stopPropagation();dr=false;}
+function cC(){if(!cv)return;const c=cv.getContext("2d");c.clearRect(0,0,cv.width,cv.height);dG(cv);hc=false;hs=false;rhs=false;const b=document.getElementById("ckB");if(b)b.disabled=true;}
+function dG(v){const c=v.getContext("2d"),w=v.width,h=v.height;c.strokeStyle="#f0d0e0";c.lineWidth=1;c.setLineDash([6,6]);c.beginPath();c.moveTo(w/2,0);c.lineTo(w/2,h);c.moveTo(0,h/2);c.lineTo(w,h/2);c.moveTo(0,0);c.lineTo(w,h);c.moveTo(w,0);c.lineTo(0,h);c.stroke();c.setLineDash([]);}
+
+function sP(id){document.querySelectorAll(".pg").forEach(p=>p.classList.remove("on"));document.getElementById("p"+id).classList.add("on");document.getElementById("hBtn").style.display=(id==="h"||id==="y")?"none":"block";}
+function goHome(){idx=0;ph="ans";pk=null;hs=false;res={};ok=0;ng=0;sP("h");rH();}
+function startAt(si){idx=A.findIndex(q=>q.si===si);ph="ans";pk=null;hs=false;res={};ok=0;ng=0;sP("q");rQ();}
+
+function rH(){const e=document.getElementById("ph");
+let h='<div style="text-align:center" class="fi"><div style="font-size:13px;color:#c38fff;font-weight:800;letter-spacing:5px;margin-bottom:6px">🌸 小学5年生 語句ドリル 🌸</div>';
+h+='<div style="font-size:52px;font-weight:900;margin-bottom:4px;background:linear-gradient(135deg,#ff6b9d,#ff8ec4,#c38fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent">第6回</div>';
+h+='<div style="font-size:14px;color:#b080c0;margin-bottom:8px">語句と修飾語</div>';
+h+='<div style="font-size:28px;margin-bottom:20px;animation:float 3s ease infinite">🎀✨📖✨🎀</div>';
+S.forEach((s,i)=>{const ic=s.ty.startsWith("w")?"✏️手書き":"💖自動採点";
+h+=`<div class="hr" onclick="startAt(${i})"><span class="hn">${i+1}</span><div class="hi"><div class="n">問${s.n}：${s.tl}</div><div class="d">${s.q.length}問 ${ic}<br>例: ${s.eg}</div></div></div>`;});
+h+=`<div style="font-size:15px;color:var(--s);margin:24px 0 20px">全${T}問 ✨</div>`;
+h+='<button class="b bp" onclick="startAt(0)">🌟 全問スタート！🌟</button>';
+h+='<div style="margin-top:14px"><button class="b bg2" onclick="sP(\'y\');rY()">📊 学習りれき</button></div></div>';
+e.innerHTML=h;}
+
+function rQ(){const q=A[idx],s=q.sec,e=document.getElementById("pq");
+const iW=s.ty==="w"||s.ty==="w2"||s.ty==="wex";const iS=s.ty==="sel"||s.ty==="sel4";
+let h='<div class="fi">';
+h+=`<div style="margin-bottom:18px"><div class="pr-r"><span style="color:var(--s);font-weight:700">${idx+1} / ${T}</span><span><span style="color:var(--ok);font-weight:700">⭕${ok}</span>　<span style="color:#ff8888;font-weight:700">❌${ng}</span></span></div><div class="pr-b"><div class="pr-f" style="width:${((idx+1)/T)*100}%"></div></div></div>`;
+h+=`<div style="margin-bottom:12px"><span class="sb0">🎀 問${s.n}</span></div>`;
+if(q.qi===0)h+=`<div class="ins">${s.desc}</div>`;
+if(s.wb)h+=`<div class="wb">${s.wb.map(w=>`<span>${w}</span>`).join("")}</div>`;
+h+='<div class="qc">';
+if(s.ty==="w"&&!q.g)h+=`<div class="qb">${q.d}</div>`;
+if(s.ty==="w"&&q.g)h+=`<div class="qp"><div class="bx bxg"><div class="lb lg">お手本</div><div class="kj">${q.g}</div></div><span class="eq">≒</span><div class="bx bxf"><div class="lb lf">□に漢字を</div><div class="kj">${q.d}</div></div></div>`;
+if(s.ty==="sel")h+=`<div style="font-size:14px;color:var(--s);margin-bottom:8px;text-align:center">この熟語の類義語は？ 💭</div><div class="qb" style="letter-spacing:8px">${q.g}</div>`;
+if(s.ty==="w2")h+=`<div style="font-size:14px;color:var(--s);margin-bottom:8px;text-align:center">この熟語の類義語を漢字で書こう ✏️</div><div class="qb" style="letter-spacing:8px">${q.g}</div>`;
+if(s.ty==="wex")h+=`<div style="text-align:left"><div class="sent">${q.sen}</div><div style="font-size:14px;color:#e06090;margin-top:10px">下線部「<b>${q.ul}</b>」が修飾している言葉は？ 🔍</div></div>`;
+if(s.ty==="sel4")h+=`<div class="sent" style="margin-bottom:14px">${q.sen}</div><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><span class="ma">${q.m1}</span><span style="color:var(--s)">と</span><span class="mb">${q.m2}</span><span style="color:var(--s);font-size:14px">の関係は？</span></div>`;
+h+='</div>';
+if(ph==="ans"){
+if(iW){const cw=s.ty==="w"?220:(s.ty==="w2"?340:300),ch2=s.ty==="w"?220:(s.ty==="w2"?180:160);
+h+=`<div class="cw" style="max-width:${cw}px"><canvas id="mcv"></canvas><div class="ch">✏️ ゆびで書いてね</div></div>`;
+h+='<div style="text-align:center;margin-bottom:16px"><button class="cb" onclick="cC()">けす ✕</button></div>';
+h+=`<button id="ckB" class="b bp" disabled onclick="shA()">答えを見る 👀</button>`;}
+if(iS){h+=`<div class="sg" style="grid-template-columns:${s.ty==="sel4"?"1fr":"1fr 1fr 1fr"}">`;
+s.ch.forEach(c=>{const cl=pk===c.s?"sb2 sel":"sb2";
+h+=`<button class="${cl}" style="${s.ty==="sel4"?"text-align:left":""}" onclick="sP2('${c.s}')"><b>${c.s}</b>${s.ty==="sel4"?"　":"&nbsp;"}${c.w}</button>`;});
+h+='</div>';h+=`<button id="ckB" class="b bp" ${pk?"":"disabled"} onclick="chkSel()">こたえあわせ ✓</button>`;}}
+if(ph==="res"){const cor=pk===q.a;const cw=s.ch?s.ch.find(c=>c.s===q.a):null;
+if(cor){h+=`<div class="res-ok"><div style="font-size:28px;font-weight:900;color:#44d7a8;margin-bottom:10px;animation:bounce .6s ease">${rOkMsg()}</div>`;
+h+=`<div style="font-size:28px;font-weight:900;color:#d4609a">${q.a}${cw?"　"+cw.w:""}</div>`;}
+else{h+=`<div class="res-ng"><div style="font-size:24px;font-weight:900;color:#ff8888;margin-bottom:10px">${rNgMsg()}</div>`;
+h+=`<div style="font-size:15px;color:#ff8888;margin-bottom:8px">あなたの答え：${pk}</div>`;
+h+=`<div style="font-size:28px;font-weight:900;color:#d4609a">正解：${q.a}${cw?"　"+cw.w:""}</div>`;}
+h+=`<div class="ex" style="margin-top:12px">💡 ${q.x}</div></div>`;
+h+=`<div class="sg" style="grid-template-columns:${s.ty==="sel4"?"1fr":"1fr 1fr 1fr"};margin-bottom:16px">`;
+s.ch.forEach(c=>{let cls="sb2";if(c.s===q.a)cls="sb2 cor";else if(c.s===pk)cls="sb2 wr";
+h+=`<button class="${cls}" style="${s.ty==="sel4"?"text-align:left":""}"><b>${c.s}</b>${s.ty==="sel4"?"　":"&nbsp;"}${c.w}</button>`;});
+h+='</div>';h+=`<button class="b bv" onclick="nxt()">次の問題へ →</button>`;}
+if(ph==="jdg"){h+=`<div class="ab"><div style="font-size:14px;color:#c38fff;font-weight:700;margin-bottom:12px">📝 正解</div>`;
+if(s.ty==="w")h+=`<div style="text-align:center"><div class="ak">${q.a}</div><div style="font-size:22px;font-weight:800;color:#d4609a">${q.w}</div></div>`;
+if(s.ty==="w2")h+=`<div style="text-align:center"><div class="ak ak2">${q.a}</div><div style="font-size:17px;color:var(--s)">（${q.r}）</div></div>`;
+if(s.ty==="wex")h+=`<div style="text-align:center"><div class="ak ak2">${q.a}</div></div>`;
+h+=`<div class="ex" style="margin-top:14px">💡 ${q.x}</div></div>`;
+h+='<div class="jt">自分の答えは正解だった？ 🤔</div>';
+h+='<div class="jg"><button class="b bo" onclick="jdg(1)">⭕ 正解！</button><button class="b bp" onclick="jdg(0)">❌ ちがった</button></div>';}
+h+='</div>';e.innerHTML=h;
+if(ph==="ans"&&iW){const cw=s.ty==="w"?220:(s.ty==="w2"?340:300),ch2=s.ty==="w"?220:(s.ty==="w2"?180:160);
+setTimeout(()=>iC("mcv",cw,ch2),60);}}
+
+function sP2(sym){pk=sym;rQ();}
+function shA(){ph="jdg";rQ();}
+function chkSel(){const q=A[idx];const cor=pk===q.a;res[q.id]={c:cor,q,sec:q.sec};if(cor){ok++;spawnConfetti();spawnHearts();}else ng++;ph="res";rQ();}
+function jdg(c){const q=A[idx];res[q.id]={c:!!c,q,sec:q.sec};if(c){ok++;spawnConfetti();spawnHearts();}else ng++;nxt();}
+function nxt(){if(idx<T-1){idx++;ph="ans";pk=null;hs=false;rQ();}else{sP("s");rSc();}}
+
+function rSc(){const e=document.getElementById("ps");const p=Math.round((ok/T)*100);
+const em=p===100?"👑":p>=80?"🎉":p>=60?"💖":"💪";
+let h=`<div style="text-align:center;padding:24px" class="fi"><div style="font-size:72px;margin-bottom:8px;animation:bounce .8s ease">${em}</div>`;
+h+=`<div style="font-size:26px;font-weight:900;color:#d4609a;margin-bottom:8px">テスト完了！おつかれさま！🌸</div>`;
+h+=`<div style="font-size:56px;font-weight:900;margin-bottom:4px;background:linear-gradient(135deg,#44d7a8,#7eb8ff,#c38fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent">${ok}/${T}</div>`;
+h+=`<div style="font-size:17px;color:var(--s);margin-bottom:28px">正解率 ${p}% ✨</div>`;
+h+=rL(res);h+='<div class="bs">';
+if(ng>0)h+=`<button class="b bp" onclick="sRT()">🔄 まちがえた問題をもう一度（${ng}問）</button>`;
+h+='<button class="b bv" onclick="goHome()">🏠 ホームにもどる</button>';
+h+='<button class="b bg2" onclick="sP(\'y\');rY()">📊 学習りれき</button></div></div>';
+e.innerHTML=h;hi.s.push({d:new Date().toISOString(),r:"第6回",t:T,c:ok});sH();spawnConfetti();}
+function rL(r){let h='<div style="text-align:left;margin-bottom:28px">';
+Object.entries(r).forEach(([id,v])=>{const c=v.c?"ok":"ng",ic=v.c?"⭕":"❌";
+const lb=v.q.d||v.q.g||v.q.ul||(v.q.m1+"と"+v.q.m2);
+h+=`<div class="rr ${c}"><span style="font-size:22px">${ic}</span><span style="font-size:14px;flex:1">${lb}</span>`;
+if(!v.c)h+=`<span style="font-size:13px;color:#e08060;font-weight:700">→${v.q.w||v.q.a}</span>`;
+h+='</div>';});return h+'</div>';}
+
+function sRT(){wl=Object.values(res).filter(r=>!r.c);ri=0;rph="ans";rpk=null;rhs=false;rr={};rok=0;rng=0;sP("r");rR();}
+function rR(){const it=wl[ri],q=it.q,s=it.sec,e=document.getElementById("pr");
+const iW=s.ty==="w"||s.ty==="w2"||s.ty==="wex";const iS=s.ty==="sel"||s.ty==="sel4";
+let h='<div class="fi"><div style="padding:12px 16px;border-radius:16px;margin-bottom:16px;background:linear-gradient(135deg,#fff8f0,#fff5e0);border:2px solid #ffd166;text-align:center"><span style="font-size:15px;color:#e0a030;font-weight:800">🔄 再テスト！ まちがえた'+wl.length+'問にチャレンジ！💪</span></div>';
+h+=`<div style="margin-bottom:18px"><div class="pr-r"><span style="color:var(--s);font-weight:700">${ri+1} / ${wl.length}</span><span><span style="color:var(--ok);font-weight:700">⭕${rok}</span>　<span style="color:#ff8888;font-weight:700">❌${rng}</span></span></div><div class="pr-b"><div class="pr-f" style="width:${((ri+1)/wl.length)*100}%"></div></div></div>`;
+h+=`<div style="margin-bottom:12px"><span class="sb0">🎀 問${s.n}</span></div>`;
+h+=`<div class="ins rt">${s.desc}</div>`;
+if(s.wb)h+=`<div class="wb">${s.wb.map(w=>`<span>${w}</span>`).join("")}</div>`;
+h+='<div class="qc">';
+if(s.ty==="w"&&!q.g)h+=`<div class="qb">${q.d}</div>`;
+if(s.ty==="w"&&q.g)h+=`<div class="qp"><div class="bx bxg"><div class="lb lg">お手本</div><div class="kj">${q.g}</div></div><span class="eq">≒</span><div class="bx bxf"><div class="lb lf">□に漢字を</div><div class="kj">${q.d}</div></div></div>`;
+if(s.ty==="sel")h+=`<div style="font-size:14px;color:var(--s);margin-bottom:8px;text-align:center">この熟語の類義語は？</div><div class="qb" style="letter-spacing:8px">${q.g}</div>`;
+if(s.ty==="w2")h+=`<div style="font-size:14px;color:var(--s);margin-bottom:8px;text-align:center">類義語を漢字で書こう ✏️</div><div class="qb" style="letter-spacing:8px">${q.g}</div>`;
+if(s.ty==="wex")h+=`<div style="text-align:left"><div class="sent">${q.sen}</div><div style="font-size:14px;color:#e06090;margin-top:10px">下線部「<b>${q.ul}</b>」が修飾している言葉は？</div></div>`;
+if(s.ty==="sel4")h+=`<div class="sent" style="margin-bottom:14px">${q.sen}</div><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><span class="ma">${q.m1}</span><span style="color:var(--s)">と</span><span class="mb">${q.m2}</span><span style="color:var(--s);font-size:14px">の関係は？</span></div>`;
+h+='</div>';
+if(rph==="ans"){if(iW){const cw=s.ty==="w"?220:(s.ty==="w2"?340:300),ch2=s.ty==="w"?220:(s.ty==="w2"?180:160);
+h+=`<div class="cw" style="max-width:${cw}px"><canvas id="mcv"></canvas><div class="ch">✏️</div></div>`;
+h+='<div style="text-align:center;margin-bottom:16px"><button class="cb" onclick="cC()">けす ✕</button></div>';
+h+=`<button id="ckB" class="b bp" disabled onclick="rshA()">答えを見る 👀</button>`;}
+if(iS){h+=`<div class="sg" style="grid-template-columns:${s.ty==="sel4"?"1fr":"1fr 1fr 1fr"}">`;
+s.ch.forEach(c=>{const cl=rpk===c.s?"sb2 sel":"sb2";
+h+=`<button class="${cl}" style="${s.ty==="sel4"?"text-align:left":""}" onclick="rsP('${c.s}')"><b>${c.s}</b>${s.ty==="sel4"?"　":"&nbsp;"}${c.w}</button>`;});
+h+='</div>';h+=`<button id="ckB" class="b bp" ${rpk?"":"disabled"} onclick="rchk()">こたえあわせ ✓</button>`;}}
+if(rph==="res"){const cor=rpk===q.a;const cw=s.ch?s.ch.find(c=>c.s===q.a):null;
+if(cor){h+=`<div class="res-ok"><div style="font-size:28px;font-weight:900;color:#44d7a8;margin-bottom:10px;animation:bounce .6s ease">${rOkMsg()}</div>`;
+h+=`<div style="font-size:28px;font-weight:900;color:#d4609a">${q.a}${cw?"　"+cw.w:""}</div>`;}
+else{h+=`<div class="res-ng"><div style="font-size:24px;font-weight:900;color:#ff8888;margin-bottom:10px">${rNgMsg()}</div>`;
+h+=`<div style="font-size:15px;color:#ff8888;margin-bottom:8px">あなたの答え：${rpk}</div>`;
+h+=`<div style="font-size:28px;font-weight:900;color:#d4609a">正解：${q.a}${cw?"　"+cw.w:""}</div>`;}
+h+=`<div class="ex" style="margin-top:12px">💡 ${q.x}</div></div>`;
+h+=`<button class="b bv" onclick="rnx()">次へ →</button>`;}
+if(rph==="jdg"){h+=`<div class="ab"><div style="font-size:14px;color:#c38fff;font-weight:700;margin-bottom:12px">📝 正解</div>`;
+if(s.ty==="w")h+=`<div style="text-align:center"><div class="ak">${q.a}</div><div style="font-size:22px;font-weight:800;color:#d4609a">${q.w}</div></div>`;
+if(s.ty==="w2")h+=`<div style="text-align:center"><div class="ak ak2">${q.a}</div><div style="font-size:17px;color:var(--s)">（${q.r}）</div></div>`;
+if(s.ty==="wex")h+=`<div style="text-align:center"><div class="ak ak2">${q.a}</div></div>`;
+h+=`<div class="ex" style="margin-top:14px">💡 ${q.x}</div></div>`;
+h+='<div class="jt">自分の答えは正解だった？ 🤔</div>';
+h+='<div class="jg"><button class="b bo" onclick="rjdg(1)">⭕ 正解！</button><button class="b bp" onclick="rjdg(0)">❌ ちがった</button></div>';}
+h+='</div>';e.innerHTML=h;
+if(rph==="ans"&&iW){const cw=s.ty==="w"?220:(s.ty==="w2"?340:300),ch2=s.ty==="w"?220:(s.ty==="w2"?180:160);
+setTimeout(()=>iC("mcv",cw,ch2),60);}}
+function rsP(sym){rpk=sym;rR();}
+function rshA(){rph="jdg";rR();}
+function rchk(){const q=wl[ri].q;const cor=rpk===q.a;rr[q.id]={c:cor,q,sec:wl[ri].sec};if(cor){rok++;spawnConfetti();spawnHearts();}else rng++;rph="res";rR();}
+function rjdg(c){const q=wl[ri].q;rr[q.id]={c:!!c,q,sec:wl[ri].sec};if(c){rok++;spawnConfetti();spawnHearts();}else rng++;rnx();}
+function rnx(){if(ri<wl.length-1){ri++;rph="ans";rpk=null;rhs=false;rR();}else{sP("rs");rRS();}}
+function rRS(){const e=document.getElementById("prs"),tl=wl.length,p=Math.round((rok/tl)*100),em=p===100?"👑":p>=80?"🎉":"💪";
+let h=`<div style="text-align:center;padding:24px" class="fi"><div style="font-size:72px;margin-bottom:8px;animation:bounce .8s ease">${em}</div>`;
+h+=`<div style="font-size:26px;font-weight:900;color:#d4609a;margin-bottom:8px">再テスト完了！🌸</div>`;
+h+=`<div style="font-size:56px;font-weight:900;margin-bottom:4px;background:linear-gradient(135deg,#44d7a8,#7eb8ff,#c38fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent">${rok}/${tl}</div>`;
+h+=`<div style="font-size:17px;color:var(--s);margin-bottom:28px">正解率 ${p}%</div>`;
+h+=rL(rr);h+='<div class="bs"><button class="b bv" onclick="goHome()">🏠 ホームにもどる</button>';
+h+='<button class="b bg2" onclick="sP(\'y\');rY()">📊 学習りれき</button></div></div>';e.innerHTML=h;spawnConfetti();}
+
+function rY(){const e=document.getElementById("py"),ss=hi.s||[];
+let h='<div class="fi"><div style="display:flex;gap:12px;align-items:center;margin-bottom:22px"><button style="background:#fff;border:2px solid var(--bd);border-radius:12px;color:var(--a);padding:10px 16px;font-size:15px;font-weight:700;cursor:pointer" onclick="goHome()">← もどる</button><div style="font-size:22px;font-weight:900;color:#d4609a">📊 学習りれき</div></div>';
+if(!ss.length){h+='<div style="text-align:center;padding:44px;color:var(--s);background:#fff;border-radius:20px;border:2px dashed var(--bd)"><div style="font-size:48px;margin-bottom:12px">📝</div>まだ履歴がないよ！<br>テストを受けてみてね🌸</div>';}
+else{const avg=Math.round(ss.reduce((a,x)=>a+(x.c/x.t)*100,0)/ss.length),best=Math.max(...ss.map(x=>Math.round((x.c/x.t)*100)));
+h+=`<div class="stg"><div class="stb"><div style="font-size:28px;font-weight:900;color:#c38fff">${ss.length}</div><div style="font-size:11px;color:var(--s)">回数</div></div><div class="stb"><div style="font-size:28px;font-weight:900;color:#44d7a8">${avg}%</div><div style="font-size:11px;color:var(--s)">平均</div></div><div class="stb"><div style="font-size:28px;font-weight:900;color:#ffb347">${best}%</div><div style="font-size:11px;color:var(--s)">最高</div></div></div>`;
+[...ss].reverse().forEach(x=>{const p=Math.round((x.c/x.t)*100),d=new Date(x.d),col=p>=80?"#44d7a8":p>=60?"#ffb347":"#ff8888";
+h+=`<div style="background:#fff;border-radius:16px;padding:16px;margin-bottom:8px;border:2px solid var(--bd);display:flex;justify-content:space-between"><div><div style="font-size:15px;font-weight:800;color:#d4609a">${x.r}</div><div style="font-size:12px;color:var(--s)">${d.toLocaleDateString("ja-JP")} ${d.toLocaleTimeString("ja-JP",{hour:"2-digit",minute:"2-digit"})}</div></div><div style="text-align:right"><div style="font-size:22px;font-weight:900;color:${col}">${x.c}/${x.t}</div><div style="font-size:12px;color:var(--s)">${p}%</div></div></div>`;});
+h+='<button style="margin-top:18px;padding:12px 20px;border-radius:14px;background:#fff;color:var(--d);border:2px dashed var(--d);font-size:13px;cursor:pointer" onclick="hi={s:[]};sH();rY()">🗑 履歴をすべて消す</button>';}
+h+='</div>';e.innerHTML=h;}
+rH();
+</script>
+</body>
+</html>
